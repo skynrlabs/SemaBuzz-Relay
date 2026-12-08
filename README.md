@@ -267,10 +267,6 @@ sudo systemctl enable --now semabuzz-relay
 
 ---
 
-## 💬 Community
-
-Join the [SemaBuzz Discord](https://discord.gg/25mPUWUAa) to ask questions, share what you're building, and follow development.
-
 ## 🤝 Contributing
 
 Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) for the branch model, coding standards, and PR process.
